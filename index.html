@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eventify</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark eventify-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <span class="brand-icon me-2"><i class="bi bi-calendar-event-fill"></i></span>
+        Eventify
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events">Explore Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="d-flex flex-column flex-lg-row gap-2">
+          <a href="#" class="btn btn-outline-light-custom">Login</a>
+          <a href="#" class="btn btn-primary">Create Account</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <header class="hero-section" id="home">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="hero-pill mb-4">
+            <i class="bi bi-stars text-secondary me-2"></i>India’s #1 Live Event Discovery Platform
+          </span>
+          <h1 class="hero-title">Discover Events.<br><span class="text-secondary">Create Memories.</span></h1>
+          <p class="hero-text">Find exciting concerts, workshops, conferences, and experiences happening around you.</p>
+          <div class="d-flex flex-column flex-sm-row gap-3 mb-5">
+            <a href="#events" class="btn btn-secondary btn-lg"><i class="bi bi-compass me-2"></i>Explore Events</a>
+            <a href="#organizer" class="btn btn-outline-light-custom btn-lg"><i class="bi bi-plus-circle me-2"></i>Host an Event</a>
+          </div>
+          <div class="row hero-stats pt-4 g-4">
+            <div class="col-6 col-md-4">
+              <h3>500+</h3>
+              <p>Live Events Monthly</p>
+            </div>
+            <div class="col-6 col-md-4">
+              <h3 class="text-secondary">120K+</h3>
+              <p>Happy Attendees</p>
+            </div>
+            <div class="col-12 col-md-4">
+              <h3>4.9/5</h3>
+              <p>Verified Organizer Rating</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-card">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1000&q=80"
+                 class="img-fluid hero-img" alt="Audience at a live tech summit">
+            <div class="hero-card-info d-flex justify-content-between align-items-center">
+              <div>
+                <span class="badge bg-secondary mb-2">Trending Now</span>
+                <h5 class="mb-0 text-white">Live Concerts &amp; Tech Summits</h5>
+              </div>
+              <div class="text-center hero-cities">
+                <i class="bi bi-geo-alt-fill text-secondary"></i> 15+
+                <small class="d-block">Cities</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <section class="section-pad bg-light" id="categories">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Browse Interests</span>
+        <h2 class="section-title">Explore Events by Category</h2>
+        <p class="section-sub mx-auto">Curated experiences across music, technology, sports, and culture tailored to your passion.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="category-card h-100">
+            <div class="cat-icon"><i class="bi bi-music-note-beamed"></i></div>
+            <h4>Music &amp; Concerts</h4>
+            <p>Live stadium tours, indie acoustic nights, EDM festivals, and classical symphony performances.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="category-card h-100">
+            <div class="cat-icon"><i class="bi bi-cpu"></i></div>
+            <h4>Technology &amp; Workshops</h4>
+            <p>Hands-on coding bootcamps, AI developer summits, hackathons, and product design labs.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="category-card h-100">
+            <div class="cat-icon"><i class="bi bi-briefcase"></i></div>
+            <h4>Business Conferences</h4>
+            <p>Startup pitch days, leadership forums, investor networking meetups, and growth masterclasses.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="category-card h-100">
+            <div class="cat-icon"><i class="bi bi-trophy"></i></div>
+            <h4>Sports Events</h4>
+            <p>City marathons, cycling rallies, cricket tournaments, e-sports arenas, and fitness challenges.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="category-card h-100">
+            <div class="cat-icon"><i class="bi bi-palette"></i></div>
+            <h4>Art &amp; Entertainment</h4>
+            <p>Contemporary art galleries, stand-up comedy specials, theatre plays, and photography exhibitions.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="category-card h-100">
+            <div class="cat-icon"><i class="bi bi-cup-hot"></i></div>
+            <h4>Food Festivals</h4>
+            <p>Gourmet street food carnivals, artisanal coffee tastings, culinary pop-ups, and dessert fairs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section-pad" id="events">
+    <div class="container">
+      <div class="mb-5">
+        <span class="section-tag">Don't Miss Out</span>
+        <h2 class="section-title">Upcoming Events</h2>
+        <p class="section-sub">Book your passes early for top-rated events across North India</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100">
+            <div class="event-img-wrap">
+              <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Tech Innovators Summit">
+              <span class="badge bg-primary event-badge">Technology</span>
+              <div class="date-box"><strong>18</strong><span>Apr</span></div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h4 class="event-title">Tech Innovators Summit</h4>
+              <ul class="event-meta list-unstyled">
+                <li><i class="bi bi-calendar3"></i> Saturday, 18 April 2026</li>
+                <li><i class="bi bi-clock"></i> 10:00 AM – 5:00 PM</li>
+                <li><i class="bi bi-geo-alt-fill"></i> IT Park Convention Center, Chandigarh</li>
+              </ul>
+              <div class="event-footer mt-auto d-flex justify-content-between align-items-center">
+                <div><small>Ticket Price</small><div class="price">₹1,499</div></div>
+                <a href="#" class="btn btn-primary rounded-pill">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100">
+            <div class="event-img-wrap">
+              <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Summer Music Festival">
+              <span class="badge bg-secondary event-badge">Music</span>
+              <div class="date-box"><strong>25</strong><span>Apr</span></div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h4 class="event-title">Summer Music Festival</h4>
+              <ul class="event-meta list-unstyled">
+                <li><i class="bi bi-calendar3"></i> Saturday, 25 April 2026</li>
+                <li><i class="bi bi-clock"></i> 4:00 PM – 11:00 PM</li>
+                <li><i class="bi bi-geo-alt-fill"></i> JLN Stadium Arena, Delhi</li>
+              </ul>
+              <div class="event-footer mt-auto d-flex justify-content-between align-items-center">
+                <div><small>Ticket Price</small><div class="price">₹2,299</div></div>
+                <a href="#" class="btn btn-primary rounded-pill">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100">
+            <div class="event-img-wrap">
+              <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Startup Growth Conference">
+              <span class="badge bg-dark event-badge">Business</span>
+              <div class="date-box"><strong>03</strong><span>May</span></div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h4 class="event-title">Startup Growth Conference</h4>
+              <ul class="event-meta list-unstyled">
+                <li><i class="bi bi-calendar3"></i> Sunday, 03 May 2026</li>
+                <li><i class="bi bi-clock"></i> 9:30 AM – 6:00 PM</li>
+                <li><i class="bi bi-geo-alt-fill"></i> Cyber Hub Auditorium, Gurugram</li>
+              </ul>
+              <div class="event-footer mt-auto d-flex justify-content-between align-items-center">
+                <div><small>Ticket Price</small><div class="price">₹1,999</div></div>
+                <a href="#" class="btn btn-primary rounded-pill">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100">
+            <div class="event-img-wrap">
+              <img src="https://images.unsplash.com/photo-1452626038306-9aae5e071dd3?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="City Marathon 2026">
+              <span class="badge bg-success event-badge">Sports</span>
+              <div class="date-box"><strong>10</strong><span>May</span></div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h4 class="event-title">City Marathon 2026</h4>
+              <ul class="event-meta list-unstyled">
+                <li><i class="bi bi-calendar3"></i> Sunday, 10 May 2026</li>
+                <li><i class="bi bi-clock"></i> 5:30 AM – 10:30 AM</li>
+                <li><i class="bi bi-geo-alt-fill"></i> Sukhna Lake Promenade, Chandigarh</li>
+              </ul>
+              <div class="event-footer mt-auto d-flex justify-content-between align-items-center">
+                <div><small>Ticket Price</small><div class="price">₹799</div></div>
+                <a href="#" class="btn btn-primary rounded-pill">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100">
+            <div class="event-img-wrap">
+              <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Creative Arts Exhibition">
+              <span class="badge bg-info event-badge">Art</span>
+              <div class="date-box"><strong>16</strong><span>May</span></div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h4 class="event-title">Creative Arts Exhibition</h4>
+              <ul class="event-meta list-unstyled">
+                <li><i class="bi bi-calendar3"></i> Saturday, 16 May 2026</li>
+                <li><i class="bi bi-clock"></i> 11:00 AM – 7:00 PM</li>
+                <li><i class="bi bi-geo-alt-fill"></i> Jawahar Kala Kendra, Jaipur</li>
+              </ul>
+              <div class="event-footer mt-auto d-flex justify-content-between align-items-center">
+                <div><small>Ticket Price</small><div class="price">₹499</div></div>
+                <a href="#" class="btn btn-primary rounded-pill">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100">
+            <div class="event-img-wrap">
+              <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Street Food Carnival">
+              <span class="badge bg-danger event-badge">Food</span>
+              <div class="date-box"><strong>24</strong><span>May</span></div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h4 class="event-title">Street Food Carnival</h4>
+              <ul class="event-meta list-unstyled">
+                <li><i class="bi bi-calendar3"></i> Sunday, 24 May 2026</li>
+                <li><i class="bi bi-clock"></i> 12:00 PM – 10:00 PM</li>
+                <li><i class="bi bi-geo-alt-fill"></i> Central Exhibition Grounds, Ambala</li>
+              </ul>
+              <div class="event-footer mt-auto d-flex justify-content-between align-items-center">
+                <div><small>Ticket Price</small><div class="price">₹299</div></div>
+                <a href="#" class="btn btn-primary rounded-pill">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section-pad bg-light" id="spotlight">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Spotlight Experience</span>
+        <h2 class="section-title">Event of the Month</h2>
+      </div>
+      <div class="featured-box">
+        <div class="row g-0 align-items-stretch">
+          <div class="col-lg-6">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=80"
+                 class="featured-img" alt="Starlight Symphony &amp; Indie Music Gala 2026">
+          </div>
+          <div class="col-lg-6">
+            <div class="featured-content">
+              <span class="badge bg-secondary featured-pill mb-3"><i class="bi bi-award-fill me-1"></i> Featured Festival • Limited VIP Passes</span>
+              <h2 class="text-white">Starlight Symphony &amp; Indie Music Gala 2026</h2>
+              <p class="featured-desc">Experience an unforgettable open-air evening featuring 12 chart-topping indie bands, live orchestral fusion, immersive laser light shows, and gourmet culinary lounges under the stars.</p>
+              <div class="info-box mb-3">
+                <small>Date &amp; Time</small>
+                <div><i class="bi bi-calendar-check text-secondary me-2"></i><strong>June 14, 2026 • 6:00 PM</strong></div>
+              </div>
+              <div class="info-box mb-4">
+                <small>Venue</small>
+                <div><i class="bi bi-geo-alt text-secondary me-2"></i><strong>Leisure Valley Arena, Chandigarh</strong></div>
+              </div>
+              <hr class="featured-hr">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-3">
+                <div>
+                  <small class="featured-small">Passes Starting At</small>
+                  <div class="featured-price">₹2,499</div>
+                </div>
+                <a href="#" class="btn btn-secondary btn-lg"><i class="bi bi-ticket-perforated me-2"></i>Book Tickets</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section-pad" id="about">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Built for Attendees &amp; Hosts</span>
+        <h2 class="section-title">Why Choose Eventify?</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="why-card h-100 text-center">
+            <div class="why-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+            <h4>Easy Online Registration</h4>
+            <p>Reserve your seat in under 60 seconds with instant digital QR passes sent directly to your inbox.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="why-card h-100 text-center">
+            <div class="why-icon"><i class="bi bi-patch-check-fill"></i></div>
+            <h4>Verified Event Organizers</h4>
+            <p>Every host and venue goes through strict quality verification for safe, well-managed experiences.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="why-card h-100 text-center">
+            <div class="why-icon"><i class="bi bi-grid-fill"></i></div>
+            <h4>Multiple Event Categories</h4>
+            <p>From tech summits and marathons to art galleries and food carnivals, explore events for every mood.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="why-card h-100 text-center">
+            <div class="why-icon"><i class="bi bi-shield-lock-fill"></i></div>
+            <h4>Secure Ticket Booking</h4>
+            <p>Encrypted checkout with transparent pricing, zero hidden fees, and hassle-free refund protection.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="pb-5" id="organizer">
+    <div class="container">
+      <div class="organizer-banner">
+        <span class="badge bg-secondary organizer-tag mb-3">For Creators &amp; Event Hosts</span>
+        <h2>Have an Event to Organize?</h2>
+        <p>Bring your ideas to life. Create, promote, and manage your events with Eventify.</p>
+        <a href="#" class="btn btn-secondary btn-lg"><i class="bi bi-rocket-takeoff-fill me-2"></i>Start Organizing</a>
+      </div>
+    </div>
+  </section>
+  <section class="pb-5">
+    <div class="container">
+      <div class="newsletter-box text-center">
+        <span class="section-tag">Stay Updated</span>
+        <h2 class="section-title">Never Miss an Event!</h2>
+        <p class="section-sub mx-auto">Subscribe to our weekly city guide for early-bird ticket drops, exclusive discounts, and curated weekend events.</p>
+        <form class="mx-auto newsletter-form" onsubmit="return false;">
+          <div class="input-group input-group-lg">
+            <input type="email" class="form-control" placeholder="Enter your email address..." aria-label="Email address">
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <footer class="eventify-footer" id="contact">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <a class="navbar-brand d-flex align-items-center mb-3" href="#home">
+            <span class="brand-icon me-2"><i class="bi bi-calendar-event-fill"></i></span>
+            Eventify
+          </a>
+          <p>Eventify connects curious minds and music lovers with unforgettable concerts, workshops, conferences, and community festivals across India.</p>
+          <div class="social-icons d-flex gap-2 mt-4">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Explore Events</a></li>
+            <li><a href="#spotlight">Event of the Month</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#organizer">Host an Event</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5>Event Categories</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#categories">Music &amp; Concerts</a></li>
+            <li><a href="#categories">Technology &amp; Workshops</a></li>
+            <li><a href="#categories">Business Conferences</a></li>
+            <li><a href="#categories">Sports &amp; Marathons</a></li>
+            <li><a href="#categories">Art &amp; Food Festivals</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5>Contact Us</h5>
+          <ul class="list-unstyled footer-contact">
+            <li><i class="bi bi-geo-alt-fill"></i> Plot 42, Rajiv Gandhi IT Park, Chandigarh</li>
+            <li><i class="bi bi-envelope-fill"></i> support@eventify.in</li>
+            <li><i class="bi bi-telephone-fill"></i> +91 172 400 8899</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-1">© 2026 Eventify Events Pvt. Ltd. All rights reserved.</p>
+        <p class="mb-0">Designed with Bootstrap 5 &amp; Custom CSS</p>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
